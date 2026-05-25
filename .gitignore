@@ -1,0 +1,10 @@
+node_modules/
+.npm-cache/
+.chrome-pdf-profile/
+netlify-deploy.*.log
+server.*.log
+static-server.js
+package.json
+package-lock.json
+*.pdf
+*.zip
